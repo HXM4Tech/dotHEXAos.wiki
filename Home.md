@@ -20,5 +20,6 @@ In this wiki I gonna put some tips how to use HEXAos. If you don't know text ope
 * **crashtest** - test error screen
 * **calc** - calculator
 * **set** - set string variable
+* **run** - run shell script
 
 ### Next articles comming soon
